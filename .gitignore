@@ -1,0 +1,10 @@
+# Personal settings (contains your folder paths) - never commit
+downloader_settings.json
+# Downloads
+*.mp3
+*.mp4
+*.m4a
+*.webm
+*.part
+*.ytdl
+__pycache__/
